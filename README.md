@@ -20,3 +20,9 @@ GPT-6.2 Astra в Codex на X-High: пять заданий, по одному �
 The model files are unchanged. The Windows pet is a single unsigned .exe (SmartScreen may ask to confirm); the C# source and build script are in `3-desktop-pet/source`.
 
 [Telegram](https://t.me/kostik_neuro) · [YouTube](https://www.youtube.com/@kosti_neuro)
+
+## License · Лицензия
+
+© 2026 Ботанутый Костя. All rights reserved. Play and read the code freely; copying, re-uploading the games to other sites (Yandex Games, Poki, CrazyGames, itch.io…) or selling them needs written permission. Details and third-party licenses: [LICENSE](LICENSE). Original: https://rating.kostya.app
+
+Играть и смотреть код можно; копировать, перезаливать игры на другие площадки и продавать — только с письменного разрешения. Подробно: [LICENSE](LICENSE).
