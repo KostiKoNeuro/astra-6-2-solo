@@ -1,5 +1,7 @@
 # GPT-6.2 Astra: пять тестов / five tests
 
+**📺 YouTube-канал / YouTube channel:** [Ботанутый Костя](https://www.youtube.com/@kosti_neuro)
+
 [Играть и скачать результаты (RU)](https://kostikoneuro.github.io/astra-6-2-solo/?lang=ru) · [Play the results (EN)](https://kostikoneuro.github.io/astra-6-2-solo/?lang=en)
 
 GPT-6.2 Astra в Codex на X-High: пять заданий, по одному промпту, без правок. Все пять уложились в час. Оценка в ролике 45/50.
